@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily English - 한국 직장인을 위한 영어 학습</title>
+  <meta name="description" content="한국 직장인을 위한 영어 학습 서비스 Daily English">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 상단 헤더: 서비스 이름과 메뉴 (메뉴 버튼은 app.js가 채웁니다) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="brand" data-action="nav" data-view="home" aria-label="Daily English 홈으로">
+        Daily <span>English</span>
+      </button>
+      <nav id="nav" class="nav" aria-label="메인 메뉴"></nav>
+    </div>
+  </header>
+
+  <!-- 본문: 선택한 메뉴에 따라 app.js가 화면을 그려 넣습니다 -->
+  <main id="app" class="container">
+    <noscript>
+      <div class="error-box">
+        <h2>자바스크립트가 꺼져 있어요</h2>
+        <p>브라우저 설정에서 자바스크립트를 켠 뒤 다시 열어 주세요.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <p>음성은 브라우저에 내장된 기능을 사용합니다. 소리가 나지 않으면 기기 볼륨과 영어 음성 설치 여부를 확인해 주세요.</p>
+    <p>학습 기록은 이 브라우저에만 저장됩니다.</p>
+  </footer>
+
+  <!-- 순서가 중요해요: 콘텐츠 데이터 먼저, 그다음 화면 동작 -->
+  <script src="english-content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
